@@ -18,25 +18,25 @@ const light = {
   colors: {
     background: '#FFFFFF',
     surface: '#FFFFFF',
-    primary: '#d32f2f',
+    primary: '#2563eb',
     secondary: '#64748b',
-    error: '#ef4444',
+    error: '#dc2626',
     info: '#0ea5e9',
-    success: '#10b981',
-    warning: '#f59e0b',
+    success: '#16a34a',
+    warning: '#eab308',
   },
 }
 const dark = {
   dark: true,
   colors: {
-    background: '#0b1220',
-    surface: '#111827',
-    primary: '#ef5350',
-    secondary: '#94a3b8',
-    error: '#f87171',
+    background: '#020617',
+    surface: '#0f172a',
+    primary: '#38bdf8',
+    secondary: '#818cf8',
+    error: '#f97373',
     info: '#38bdf8',
-    success: '#34d399',
-    warning: '#fbbf24',
+    success: '#22c55e',
+    warning: '#eab308',
   },
 }
 
@@ -45,7 +45,7 @@ export default defineNuxtPlugin((nuxtApp) => {
     blueprint: md3,
     icons: { defaultSet: 'mdi', aliases, sets: { mdi } },
     theme: {
-      defaultTheme: 'light',     // 👈 ชื่อให้ตรงกับที่เราจะสลับ
+      defaultTheme: 'dark',     // 👈 ใช้ธีมมืดเป็นค่าเริ่มต้น
       themes: { light, dark },
     },
   })

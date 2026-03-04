@@ -79,21 +79,21 @@
     <v-list-item
       :title="auth.user?.name || 'ไม่ระบุชื่อ'"
       :subtitle="auth.user?.email || '-'"
-      prepend-icon="mdi-account"
+      prepend-icon="mdi-account-outline"
     />
     <v-divider class="my-2" />
     <NuxtLink to="/me" class="no-underline">
       <v-list-item title="Profile" prepend-icon="mdi-account-cog-outline" />
     </NuxtLink>
-    <v-list-item title="Logout" prepend-icon="mdi-logout" @click="logout" />
+    <v-list-item title="Logout" prepend-icon="mdi-logout-variant" @click="logout" />
   </v-list>
 </v-menu>
 
     </v-app-bar>
 
     <!-- Content -->
-    <v-main class="bg-gray-50">
-      <div class="p-4 lg:p-6">
+    <v-main class="bg-slate-950">
+      <div class="p-4 lg:p-6 text-slate-100">
         <slot />
       </div>
     </v-main>
@@ -135,7 +135,7 @@ const initials = computed(() => {
 const { menu } = useMenu(role)
 
 // Theme sync
-const themeName = useState('theme', () => 'light')
+const themeName = useState('theme', () => 'dark')
 function applyTheme (name) {
   theme.global.name.value = name
   if (typeof document !== 'undefined') {

@@ -29,7 +29,7 @@ onMounted(() => {
       <v-spacer />
       <NuxtLink to="/theme" class="mr-4">Theme</NuxtLink>
       <!-- โปรไฟล์ -->
-      <v-btn icon="mdi-account-circle" variant="text" />
+      <v-btn icon="mdi-account-circle-outline" variant="text" />
     </v-app-bar>
 
     <v-navigation-drawer v-model="drawer" width="260">

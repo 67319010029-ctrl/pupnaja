@@ -349,7 +349,7 @@ onMounted(fetchData)
           <v-divider />
           <v-card-text class="pa-0">
             <!-- Indicator Header -->
-            <div class="d-flex align-center justify-space-between px-4 py-2 bg-grey-lighten-4">
+            <div class="d-flex align-center justify-space-between px-4 py-2 bg-slate-800 text-slate-100">
               <span class="text-subtitle-2 font-weight-bold">
                 <v-icon icon="mdi-format-list-checks" size="18" class="mr-1" />
                 ตัวชี้วัดในหัวข้อนี้
@@ -362,7 +362,7 @@ onMounted(fetchData)
             <!-- Indicators Table -->
             <v-table v-if="indicatorsOf(t.id).length" density="compact" class="indicators-table">
               <thead>
-                <tr class="bg-grey-lighten-5">
+                <tr class="bg-slate-900 text-slate-100">
                   <th style="width: 100px">รหัส</th>
                   <th>ชื่อตัวชี้วัด</th>
                   <th style="width: 120px">ประเภท</th>

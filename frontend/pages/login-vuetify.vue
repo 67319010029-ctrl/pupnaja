@@ -61,7 +61,7 @@ async function onSubmit () {
             density="comfortable"
             :rules="pwRules"
             autocomplete="current-password"
-            :append-inner-icon="showPw ? 'mdi-eye-off' : 'mdi-eye'"
+            :append-inner-icon="showPw ? 'mdi-eye-off-outline' : 'mdi-eye-outline'"
             @click:append-inner="showPw = !showPw"
           />
 

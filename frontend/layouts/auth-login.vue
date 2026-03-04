@@ -19,7 +19,7 @@
 
 <style scoped>
 .login-bg {
-  background: linear-gradient(135deg, #2d0f0f 0%, #5c1a1a 50%, #3d1f1f 100%);
+  background: radial-gradient(circle at top left, #1e293b 0%, #020617 45%, #000000 100%);
   min-height: 100vh;
   overflow: hidden;
   position: relative;
@@ -44,31 +44,31 @@
 
 .shape-1 {
   width: 400px; height: 400px;
-  background: #dc2626;
+  background: #38bdf8;
   top: -10%; left: -5%;
   animation-delay: 0s;
 }
 .shape-2 {
   width: 350px; height: 350px;
-  background: #b91c1c;
+  background: #0ea5e9;
   top: 50%; right: -8%;
   animation-delay: -4s;
 }
 .shape-3 {
   width: 300px; height: 300px;
-  background: #991b1b;
+  background: #6366f1;
   bottom: -5%; left: 30%;
   animation-delay: -8s;
 }
 .shape-4 {
   width: 250px; height: 250px;
-  background: #ef4444;
+  background: #22c55e;
   top: 20%; right: 25%;
   animation-delay: -12s;
 }
 .shape-5 {
   width: 200px; height: 200px;
-  background: #f87171;
+  background: #eab308;
   bottom: 20%; left: 10%;
   animation-delay: -6s;
 }

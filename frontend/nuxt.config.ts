@@ -41,6 +41,18 @@ export default defineNuxtConfig({
     compatibilityDate: '2025-10-12', // 🔥 วันที่ตามที่ Nuxt แนะนำใน warning
   },
 
+  app: {
+    head: {
+      link: [
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+      ],
+      meta: [
+        { name: 'theme-color', content: '#020617' },
+        { name: 'color-scheme', content: 'dark' },
+      ],
+    },
+  },
+
   modules: ['@pinia/nuxt'],
    pinia: {
     autoImports: ['defineStore', 'storeToRefs']

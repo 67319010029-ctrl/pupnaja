@@ -5,7 +5,7 @@
       <!-- Brand -->
       <div class="brand-section">
         <div class="logo-circle">
-          <v-icon size="40" color="white">mdi-shield-check</v-icon>
+          <v-icon size="40" color="white">mdi-shield-check-outline</v-icon>
         </div>
         <h1 class="brand-title">Personnel Evaluation</h1>
         <p class="brand-subtitle">เลือกประเภทผู้ใช้เพื่อเข้าสู่ระบบ</p>
@@ -17,7 +17,7 @@
       <div class="role-cards">
         <NuxtLink to="/login/admin" class="role-card role-admin">
           <div class="role-icon-wrap role-icon-admin">
-            <v-icon size="32" color="white">mdi-shield-crown</v-icon>
+            <v-icon size="32" color="white">mdi-shield-crown-outline</v-icon>
           </div>
           <div class="role-info">
             <span class="role-name">Admin</span>
@@ -28,7 +28,7 @@
 
         <NuxtLink to="/login/evaluator" class="role-card role-evaluator">
           <div class="role-icon-wrap role-icon-evaluator">
-            <v-icon size="32" color="white">mdi-clipboard-check</v-icon>
+            <v-icon size="32" color="white">mdi-clipboard-check-outline</v-icon>
           </div>
           <div class="role-info">
             <span class="role-name">Evaluator</span>
@@ -39,7 +39,7 @@
 
         <NuxtLink to="/login/evaluatee" class="role-card role-evaluatee">
           <div class="role-icon-wrap role-icon-evaluatee">
-            <v-icon size="32" color="white">mdi-account</v-icon>
+            <v-icon size="32" color="white">mdi-account-outline</v-icon>
           </div>
           <div class="role-info">
             <span class="role-name">Evaluatee</span>

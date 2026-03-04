@@ -174,7 +174,7 @@ onMounted(fetchData)
               <v-card-text class="pa-0">
                 <v-table v-if="indicatorsOf(t.id).length" density="compact">
                   <thead>
-                    <tr class="bg-grey-lighten-4">
+                    <tr class="bg-slate-800 text-slate-100">
                       <th style="width: 100px">รหัส</th>
                       <th>ตัวชี้วัด</th>
                       <th style="width: 100px">ประเภท</th>

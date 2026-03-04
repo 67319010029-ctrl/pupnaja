@@ -253,10 +253,10 @@ onMounted(fetchAssignments)
 
 <style scoped>
 .report-container {
-  background: white;
+  background: #020617;
   padding: 2rem;
   border-radius: 12px;
-  border: 1px solid #e0e0e0;
+  border: 1px solid #1f2937;
 }
 
 .report-header {
@@ -267,12 +267,12 @@ onMounted(fetchAssignments)
 .report-title {
   font-size: 1.4rem;
   font-weight: 700;
-  color: #1a1a2e;
+  color: #e5e7eb;
 }
 
 .report-subtitle {
   font-size: 0.9rem;
-  color: #666;
+  color: #9ca3af;
   margin-top: 0.25rem;
 }
 

@@ -19,16 +19,16 @@ const MAP = {
     {
       label: 'จัดการผู้ใช้',
       items: [
-        { label: 'กรรมการ', to: '/admin/users?role=evaluator', icon: 'mdi-account-tie' },
-        { label: 'บุคลากร', to: '/admin/users?role=evaluatee', icon: 'mdi-account-school' },
+        { label: 'กรรมการ', to: '/admin/users?role=evaluator', icon: 'mdi-account-tie-outline' },
+        { label: 'บุคลากร', to: '/admin/users?role=evaluatee', icon: 'mdi-account-school-outline' },
       ]
     },
     {
       label: 'จัดการการประเมิน',
       items: [
-        { label: 'Periods', to: '/admin/periods', icon: 'mdi-calendar-range' },
+        { label: 'Periods', to: '/admin/periods', icon: 'mdi-calendar-range-outline' },
         { label: 'Topics & Indicators', to: '/admin/topics', icon: 'mdi-book-open-variant' },
-        { label: 'Assignments', to: '/admin/assignments', icon: 'mdi-account-multiple-check' },
+        { label: 'Assignments', to: '/admin/assignments', icon: 'mdi-account-multiple-check-outline' },
         { label: 'Monitor', to: '/admin/monitor', icon: 'mdi-progress-check' },
       ]
     },
@@ -48,7 +48,7 @@ const MAP = {
     {
       label: 'ACCOUNT',
       items: [
-        { label: 'Profile', to: '/admin/profile', icon: 'mdi-account' },
+        { label: 'Profile', to: '/admin/profile', icon: 'mdi-account-outline' },
       ]
     }
   ],
@@ -58,11 +58,11 @@ const MAP = {
       label: 'EVALUATION',
       items: [
         { label: 'Dashboard', to: '/eval', icon: 'mdi-view-dashboard-outline' },
-        { label: 'รายชื่อผู้ถูกประเมิน', to: '/eval/evaluatees', icon: 'mdi-account-group' },
+        { label: 'รายชื่อผู้ถูกประเมิน', to: '/eval/evaluatees', icon: 'mdi-account-group-outline' },
         { label: 'Assigned Tasks', to: '/eval/tasks', icon: 'mdi-clipboard-check-outline' },
         { label: 'Results', to: '/eval/results', icon: 'mdi-file-check-outline' },
         { label: 'History', to: '/eval/history', icon: 'mdi-history' },
-        { label: 'Profile', to: '/eval/profile', icon: 'mdi-account' },
+        { label: 'Profile', to: '/eval/profile', icon: 'mdi-account-outline' },
       ]
     }
   ],
@@ -71,9 +71,9 @@ const MAP = {
     {
       label: 'MY EVALUATION',
       items: [
-        { label: 'หน้าแรก', to: '/me', icon: 'mdi-home' },
-        { label: 'รายชื่อผู้ประเมิน', to: '/me/evaluators', icon: 'mdi-account-tie' },
-        { label: 'ข้อมูลส่วนตัว', to: '/me/profile', icon: 'mdi-account' },
+        { label: 'หน้าแรก', to: '/me', icon: 'mdi-home-outline' },
+        { label: 'รายชื่อผู้ประเมิน', to: '/me/evaluators', icon: 'mdi-account-tie-outline' },
+        { label: 'ข้อมูลส่วนตัว', to: '/me/profile', icon: 'mdi-account-outline' },
         { label: 'ตัวชี้วัด', to: '/me/indicators', icon: 'mdi-format-list-bulleted-square' },
         { label: 'ผลการประเมิน', to: '/me/evaluation', icon: 'mdi-clipboard-text-outline' },
         { label: 'คะแนน', to: '/me/self-score', icon: 'mdi-star-check-outline' },

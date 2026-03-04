@@ -5,7 +5,7 @@
       <!-- Brand -->
       <div class="brand-section">
         <div class="logo-circle">
-          <v-icon size="40" color="white">mdi-clipboard-check</v-icon>
+          <v-icon size="40" color="white">mdi-clipboard-check-outline</v-icon>
         </div>
         <h1 class="brand-title">Evaluator Login</h1>
         <p class="brand-subtitle">เข้าสู่ระบบสำหรับกรรมการ</p>
@@ -39,7 +39,7 @@
             :type="showPw ? 'text' : 'password'"
             variant="outlined"
             density="comfortable"
-            :append-inner-icon="showPw ? 'mdi-eye-off' : 'mdi-eye'"
+            :append-inner-icon="showPw ? 'mdi-eye-off-outline' : 'mdi-eye-outline'"
             @click:append-inner="showPw = !showPw"
             prepend-inner-icon="mdi-lock-outline"
             :rules="[r => !!r || 'กรอกรหัสผ่าน']"
@@ -90,7 +90,7 @@
           class="submit-btn"
           rounded="lg"
         >
-          <v-icon start>mdi-login</v-icon>
+          <v-icon start>mdi-login-variant</v-icon>
           เข้าสู่ระบบ
         </v-btn>
       </form>

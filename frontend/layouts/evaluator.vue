@@ -77,18 +77,18 @@
           <v-list-item
             :title="auth.user?.name || 'ไม่ระบุชื่อ'"
             :subtitle="auth.user?.email || '-'"
-            prepend-icon="mdi-account"
+          prepend-icon="mdi-account-outline"
           />
           <v-divider class="my-2" />
           <v-list-item title="Profile" prepend-icon="mdi-account-cog-outline" to="/eval/profile" />
-          <v-list-item title="Logout" prepend-icon="mdi-logout" @click="logout" />
+        <v-list-item title="Logout" prepend-icon="mdi-logout-variant" @click="logout" />
         </v-list>
       </v-menu>
     </v-app-bar>
 
     <!-- Content -->
-    <v-main class="bg-grey-lighten-4">
-      <div class="pa-4 pa-lg-6">
+    <v-main class="bg-slate-950">
+      <div class="pa-4 pa-lg-6 text-slate-100">
         <slot />
       </div>
     </v-main>
@@ -126,7 +126,7 @@ const initials = computed(() => {
 })
 
 // Theme
-const themeName = useState('theme', () => 'light')
+const themeName = useState('theme', () => 'dark')
 function applyTheme(name) {
   theme.global.name.value = name
   if (typeof document !== 'undefined') {
